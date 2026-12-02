@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T20:19:48.273Z",
+  "updatedAt": "2026-12-02T04:36:58.124Z",
   "calendar": {
     "username": "pljf",
     "source": "https://github.com/users/pljf/contributions",
-    "captured": "2026-11-30",
-    "start": "2025-12-01",
-    "end": "2026-11-30",
+    "captured": "2026-12-02",
+    "start": "2025-12-03",
+    "end": "2026-12-02",
     "days": 365,
-    "total": 641,
+    "total": 647,
     "zeroDaysOmitted": true,
     "active": [
       [
@@ -398,6 +398,16 @@
       [
         "2026-11-25",
         2,
+        1
+      ],
+      [
+        "2026-11-30",
+        2,
+        1
+      ],
+      [
+        "2026-12-01",
+        4,
         1
       ]
     ]
