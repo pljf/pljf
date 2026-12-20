@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-19T13:21:19.412Z",
+  "updatedAt": "2026-12-20T13:30:25.604Z",
   "calendar": {
     "username": "pljf",
     "source": "https://github.com/users/pljf/contributions",
-    "captured": "2026-12-19",
-    "start": "2025-12-20",
-    "end": "2026-12-19",
+    "captured": "2026-12-20",
+    "start": "2025-12-21",
+    "end": "2026-12-20",
     "days": 365,
     "total": 804,
     "zeroDaysOmitted": true,
