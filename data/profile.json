@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-22T15:04:40.024Z",
+  "updatedAt": "2026-12-23T14:57:35.685Z",
   "calendar": {
     "username": "pljf",
     "source": "https://github.com/users/pljf/contributions",
-    "captured": "2026-12-22",
-    "start": "2025-12-23",
-    "end": "2026-12-22",
+    "captured": "2026-12-23",
+    "start": "2025-12-24",
+    "end": "2026-12-23",
     "days": 365,
     "total": 803,
     "zeroDaysOmitted": true,
@@ -545,11 +545,11 @@
   ],
   "rhythm": {
     "timeZone": "America/New_York",
-    "total": 109,
+    "total": 108,
     "counts": {
       "morning": 29,
       "daytime": 48,
-      "evening": 32,
+      "evening": 31,
       "night": 0
     }
   }
